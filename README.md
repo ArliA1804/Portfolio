@@ -8,3 +8,6 @@ Filter Bypass Manifold and Filter Bypass Manifold Explanation cover the redesign
 Lab to account for a reaction that was occurring between H2 and D2 within the molecular sieve.
 
 The poster was created to show lab results of myself and my mentor, Dr. Silvia Marino.
+
+Lock-In Amplifier Report is the report I made after designing a breadboard lock-in amplifier to remove noise from LED
+data streams.
